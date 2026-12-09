@@ -32,3 +32,8 @@ To use Excel's data analysis capabilities to understand customer segments and ex
 - Data summarisation
 - Customer segmentation
 - Interactive reporting using slicers
+
+- ## DASHBOARD
+
+- <img width="894" height="706" alt="image" src="https://github.com/user-attachments/assets/dd7dfbed-644b-4131-b243-f1ae74170d64" />
+
